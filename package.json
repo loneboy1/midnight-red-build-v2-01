@@ -1,0 +1,1 @@
+{"description":"make.fun entry: the funniest excuse an AI coding agent offers at midnight while the build is still red","license":"MIT","name":"midnight-red-build-v2-01","scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
